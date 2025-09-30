@@ -1,0 +1,26 @@
+# Ignore Unity temporary files
+/Library/
+/Temp/
+/Obj/
+/Logs/
+
+# Ignore build results
+/Build/
+/Builds/
+
+# Ignore user-specific files
+/UserSettings/
+
+# Ignore VS Code and JetBrains files
+.vscode/
+.idea/
+
+# Ignore Unity-generated files
+*.csproj
+*.sln
+*.user
+*.unityproj
+*.pidb
+*.booproj
+.DS_Store
+Thumbs.db
